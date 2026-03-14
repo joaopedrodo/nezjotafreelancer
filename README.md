@@ -185,11 +185,11 @@ Sou freelancer especializado em tarefas digitais e assistência virtual. Ajudo e
 </section>
 
 <section id="contato">
-<h2>Contato</h2>
+<h2>33991383366</h2>
 <div class="contact-box">
 <p>Interessado em trabalhar comigo?</p>
 <p>Entre em contato para discutir seu projeto.</p>
-<p>Email: seuemail@email.com</p>
+<p>Email: joaopedrodossantossouza160@gmail.com</p>
 <a class="btn" href="#">Enviar Mensagem</a>
 </div>
 </section>
